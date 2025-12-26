@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="toDo.css">
+  <title>Frontend Mentor | Todo app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body  id="back">
+
+  <div id="imgback">
+    <img src="images/bg-desktop-dark.jpg" alt="" id="imaback">
+  </div>
+
+  <div class="bodycon">
+
+    <div class="container">
+      <div class="head">
+        <h1>TODO</h1>
+      <button id="togglebutton" > <img src="images/icon-sun.svg" id="toggleicon" ></button>
+      </div>
+
+      <div class="input-container" >
+        <input type="text" id="todo-input" placeholder=" Currently typing " onclick="add()">
+      </div>
+
+
+      <div class="todo-list" id="todo-list">
+        <!-- سيتم إضافة المهام هنا ديناميكيًا   -->
+         
+      </div>
+
+
+      <div class="todo-footer" >
+  <div class="items-left" id="items-left">0  item left</div>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Cpmpleted</button>
+            </div>
+            <button class="clear-btn" id="clear-completed">Clear Completed</button>
+
+      </div>
+
+      <div class="drag-text">Drag and drop to reorder list</div>
+    </div>
+  </div>
+
+<script src="todo.js"></script>
+</body>
+
+</html>
